@@ -21,6 +21,7 @@ kubectl create cm webapp-color-map --from-literal=APP_COLOR=darkblue
 How to update config map in Pod definition file?
 
 take value from below location
+
 kubectl explain pods --recursive |grep envFrom |
 
 
