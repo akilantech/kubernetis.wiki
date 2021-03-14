@@ -13,3 +13,7 @@ spec:
 What is shortcut command for config map?
 
 kubectl get cm
+
+What is imperative way to create config map?
+
+kubectl create cm webapp-color-map --from-literal=APP_COLOR=darkblue
