@@ -44,5 +44,5 @@ containers:
     imagePullPolicy: Always
     name: webapp
     envFrom:
-    - securityRef:
+    - secretRef:
         name: db-secret
