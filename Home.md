@@ -37,4 +37,12 @@ take value from below location
 
 kubectl explain pods --recursive |grep envFrom |
 
+how to refer secrets from pod definition file?
 
+containers:
+  - image: kodekloud/simple-webapp-mysql
+    imagePullPolicy: Always
+    name: webapp
+    envFrom:
+    - securityRef:
+        name: db-secret
