@@ -9,3 +9,7 @@ spec:
  - env: 
    - name: APP_COLOR
      value: pink
+
+What is shortcut command for config map?
+
+kubectl get cm
